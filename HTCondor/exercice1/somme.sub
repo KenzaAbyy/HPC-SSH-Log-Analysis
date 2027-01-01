@@ -1,0 +1,33 @@
+# Somme de 1 à N : 10 jobs indépendants
+universe                = vanilla
+executable              = /usr/bin/python3
+transfer_executable     = False
+arguments               = somme.py $(N)
+
+# Ressources par job
+request_cpus            = 1
+request_memory          = 128MB
+request_disk            = 10MB
+
+# Transfert des fichiers
+should_transfer_files   = YES
+transfer_input_files    = somme.py
+when_to_transfer_output = ON_EXIT
+
+# Résultats
+output                  = outputs/somme_$(ClusterId).$(ProcId).out
+error                   = errors/somme_$(ClusterId).$(ProcId).err
+log                     = logs/somme_$(ClusterId).log
+
+queue N from (
+    100000
+    200000
+    300000
+    400000
+    500000
+    600000
+    700000
+    800000
+    900000
+    1000000
+)

@@ -1,0 +1,40 @@
+N        : 100000
+Somme    : 5000050000
+Hostname : node1-abouyahia
+Durée    : 0.019951 secondes
+N        : 200000
+Somme    : 20000100000
+Hostname : node2-abouyahia
+Durée    : 0.057188 secondes
+N        : 300000
+Somme    : 45000150000
+Hostname : node1-abouyahia
+Durée    : 0.084356 secondes
+N        : 400000
+Somme    : 80000200000
+Hostname : node2-abouyahia
+Durée    : 0.136050 secondes
+N        : 500000
+Somme    : 125000250000
+Hostname : node1-abouyahia
+Durée    : 0.140303 secondes
+N        : 600000
+Somme    : 180000300000
+Hostname : node1-abouyahia
+Durée    : 0.317206 secondes
+N        : 700000
+Somme    : 245000350000
+Hostname : node1-abouyahia
+Durée    : 0.256418 secondes
+N        : 800000
+Somme    : 320000400000
+Hostname : node2-abouyahia
+Durée    : 0.326880 secondes
+N        : 900000
+Somme    : 405000450000
+Hostname : node2-abouyahia
+Durée    : 0.319657 secondes
+N        : 1000000
+Somme    : 500000500000
+Hostname : node1-abouyahia
+Durée    : 0.467971 secondes

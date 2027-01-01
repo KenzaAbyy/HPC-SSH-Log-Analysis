@@ -1,0 +1,410 @@
+000 (001.000.000) 2026-12-31 01:59:38 Job submitted from host: <192.168.56.10:9618?addrs=192.168.56.10-9618&alias=head-abouyahia&noUDP&sock=schedd_1595_9da5>
+...
+000 (001.001.000) 2026-12-31 01:59:38 Job submitted from host: <192.168.56.10:9618?addrs=192.168.56.10-9618&alias=head-abouyahia&noUDP&sock=schedd_1595_9da5>
+...
+000 (001.002.000) 2026-12-31 01:59:38 Job submitted from host: <192.168.56.10:9618?addrs=192.168.56.10-9618&alias=head-abouyahia&noUDP&sock=schedd_1595_9da5>
+...
+000 (001.003.000) 2026-12-31 01:59:38 Job submitted from host: <192.168.56.10:9618?addrs=192.168.56.10-9618&alias=head-abouyahia&noUDP&sock=schedd_1595_9da5>
+...
+000 (001.004.000) 2026-12-31 01:59:38 Job submitted from host: <192.168.56.10:9618?addrs=192.168.56.10-9618&alias=head-abouyahia&noUDP&sock=schedd_1595_9da5>
+...
+000 (001.005.000) 2026-12-31 01:59:38 Job submitted from host: <192.168.56.10:9618?addrs=192.168.56.10-9618&alias=head-abouyahia&noUDP&sock=schedd_1595_9da5>
+...
+000 (001.006.000) 2026-12-31 01:59:38 Job submitted from host: <192.168.56.10:9618?addrs=192.168.56.10-9618&alias=head-abouyahia&noUDP&sock=schedd_1595_9da5>
+...
+000 (001.007.000) 2026-12-31 01:59:38 Job submitted from host: <192.168.56.10:9618?addrs=192.168.56.10-9618&alias=head-abouyahia&noUDP&sock=schedd_1595_9da5>
+...
+000 (001.008.000) 2026-12-31 01:59:38 Job submitted from host: <192.168.56.10:9618?addrs=192.168.56.10-9618&alias=head-abouyahia&noUDP&sock=schedd_1595_9da5>
+...
+000 (001.009.000) 2026-12-31 01:59:38 Job submitted from host: <192.168.56.10:9618?addrs=192.168.56.10-9618&alias=head-abouyahia&noUDP&sock=schedd_1595_9da5>
+...
+040 (001.000.000) 2026-12-31 01:59:50 Started transferring input files
+	Transferring to host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=slot1_1_2311_0ef7_3>
+...
+040 (001.000.000) 2026-12-31 01:59:50 Finished transferring input files
+...
+040 (001.001.000) 2026-12-31 01:59:50 Started transferring input files
+	Transferring to host: <192.168.56.12:9618?addrs=192.168.56.12-9618&alias=node2-abouyahia&noUDP&sock=slot1_1_2163_c771_3>
+...
+040 (001.001.000) 2026-12-31 01:59:50 Finished transferring input files
+...
+040 (001.002.000) 2026-12-31 01:59:51 Started transferring input files
+	Transferring to host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=slot1_2_2311_0ef7_4>
+...
+040 (001.002.000) 2026-12-31 01:59:51 Finished transferring input files
+...
+040 (001.003.000) 2026-12-31 01:59:51 Started transferring input files
+	Transferring to host: <192.168.56.12:9618?addrs=192.168.56.12-9618&alias=node2-abouyahia&noUDP&sock=slot1_2_2163_c771_4>
+...
+040 (001.003.000) 2026-12-31 01:59:51 Finished transferring input files
+...
+001 (001.000.000) 2026-12-31 01:59:51 Job executing on host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=startd_2277_693c>
+	SlotName: slot1_1@node1-abouyahia
+	CondorScratchDir = "/var/lib/condor/execute/dir_2779"
+	Cpus = 1
+	Disk = 28748
+	Memory = 128
+...
+006 (001.000.000) 2026-12-31 01:59:51 Image size of job updated: 10000
+	1  -  MemoryUsage of job (MB)
+	8  -  ResidentSetSize of job (KB)
+...
+040 (001.000.000) 2026-12-31 01:59:52 Started transferring output files
+...
+040 (001.000.000) 2026-12-31 01:59:52 Finished transferring output files
+...
+001 (001.002.000) 2026-12-31 01:59:52 Job executing on host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=startd_2277_693c>
+	SlotName: slot1_2@node1-abouyahia
+	CondorScratchDir = "/var/lib/condor/execute/dir_2781"
+	Cpus = 1
+	Disk = 28748
+	Memory = 128
+...
+005 (001.000.000) 2026-12-31 01:59:52 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	97  -  Run Bytes Sent By Job
+	506  -  Run Bytes Received By Job
+	97  -  Total Bytes Sent By Job
+	506  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :       14    10240     28748 
+	   Memory (MB)          :        1      128       128 
+	   TimeExecute (s)      :        0                    
+	   TimeSlotBusy (s)     :        2                    
+
+	Job terminated of its own accord at 2026-12-31T01:59:51Z with exit-code 0.
+...
+040 (001.004.000) 2026-12-31 01:59:52 Started transferring input files
+	Transferring to host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=slot1_1_2311_0ef7_5>
+...
+040 (001.004.000) 2026-12-31 01:59:52 Finished transferring input files
+...
+006 (001.002.000) 2026-12-31 01:59:52 Image size of job updated: 10000
+	1  -  MemoryUsage of job (MB)
+	8  -  ResidentSetSize of job (KB)
+...
+040 (001.002.000) 2026-12-31 01:59:52 Started transferring output files
+...
+040 (001.002.000) 2026-12-31 01:59:52 Finished transferring output files
+...
+005 (001.002.000) 2026-12-31 01:59:52 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	98  -  Run Bytes Sent By Job
+	506  -  Run Bytes Received By Job
+	98  -  Total Bytes Sent By Job
+	506  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :       14    10240     28748 
+	   Memory (MB)          :        1      128       128 
+	   TimeExecute (s)      :        0                    
+	   TimeSlotBusy (s)     :        2                    
+
+	Job terminated of its own accord at 2026-12-31T01:59:52Z with exit-code 0.
+...
+040 (001.005.000) 2026-12-31 01:59:52 Started transferring input files
+	Transferring to host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=slot1_2_2311_0ef7_6>
+...
+040 (001.005.000) 2026-12-31 01:59:52 Finished transferring input files
+...
+001 (001.004.000) 2026-12-31 01:59:53 Job executing on host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=startd_2277_693c>
+	SlotName: slot1_1@node1-abouyahia
+	CondorScratchDir = "/var/lib/condor/execute/dir_2786"
+	Cpus = 1
+	Disk = 28748
+	Memory = 128
+...
+001 (001.001.000) 2026-12-31 01:59:53 Job executing on host: <192.168.56.12:9618?addrs=192.168.56.12-9618&alias=node2-abouyahia&noUDP&sock=startd_2129_e538>
+	SlotName: slot1_1@node2-abouyahia
+	CondorScratchDir = "/var/lib/condor/execute/dir_2317"
+	Cpus = 1
+	Disk = 28772
+	Memory = 128
+...
+001 (001.003.000) 2026-12-31 01:59:53 Job executing on host: <192.168.56.12:9618?addrs=192.168.56.12-9618&alias=node2-abouyahia&noUDP&sock=startd_2129_e538>
+	SlotName: slot1_2@node2-abouyahia
+	CondorScratchDir = "/var/lib/condor/execute/dir_2319"
+	Cpus = 1
+	Disk = 28772
+	Memory = 128
+...
+006 (001.004.000) 2026-12-31 01:59:53 Image size of job updated: 10000
+	1  -  MemoryUsage of job (MB)
+	12  -  ResidentSetSize of job (KB)
+...
+006 (001.001.000) 2026-12-31 01:59:53 Image size of job updated: 10000
+	1  -  MemoryUsage of job (MB)
+	8  -  ResidentSetSize of job (KB)
+...
+001 (001.005.000) 2026-12-31 01:59:53 Job executing on host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=startd_2277_693c>
+	SlotName: slot1_2@node1-abouyahia
+	CondorScratchDir = "/var/lib/condor/execute/dir_2789"
+	Cpus = 1
+	Disk = 28748
+	Memory = 128
+...
+040 (001.004.000) 2026-12-31 01:59:53 Started transferring output files
+...
+006 (001.003.000) 2026-12-31 01:59:53 Image size of job updated: 10000
+	1  -  MemoryUsage of job (MB)
+	8  -  ResidentSetSize of job (KB)
+...
+040 (001.001.000) 2026-12-31 01:59:53 Started transferring output files
+...
+040 (001.004.000) 2026-12-31 01:59:53 Finished transferring output files
+...
+040 (001.003.000) 2026-12-31 01:59:53 Started transferring output files
+...
+040 (001.001.000) 2026-12-31 01:59:53 Finished transferring output files
+...
+005 (001.004.000) 2026-12-31 01:59:53 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	99  -  Run Bytes Sent By Job
+	506  -  Run Bytes Received By Job
+	99  -  Total Bytes Sent By Job
+	506  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :       15    10240     28748 
+	   Memory (MB)          :        1      128       128 
+	   TimeExecute (s)      :        0                    
+	   TimeSlotBusy (s)     :        1                    
+
+	Job terminated of its own accord at 2026-12-31T01:59:53Z with exit-code 0.
+...
+005 (001.001.000) 2026-12-31 01:59:53 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	98  -  Run Bytes Sent By Job
+	506  -  Run Bytes Received By Job
+	98  -  Total Bytes Sent By Job
+	506  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :       14    10240     28772 
+	   Memory (MB)          :        1      128       128 
+	   TimeExecute (s)      :        0                    
+	   TimeSlotBusy (s)     :        3                    
+
+	Job terminated of its own accord at 2026-12-31T01:59:53Z with exit-code 0.
+...
+040 (001.003.000) 2026-12-31 01:59:53 Finished transferring output files
+...
+006 (001.005.000) 2026-12-31 01:59:53 Image size of job updated: 10000
+	1  -  MemoryUsage of job (MB)
+	8  -  ResidentSetSize of job (KB)
+...
+040 (001.006.000) 2026-12-31 01:59:54 Started transferring input files
+	Transferring to host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=slot1_1_2311_0ef7_7>
+...
+005 (001.003.000) 2026-12-31 01:59:54 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	98  -  Run Bytes Sent By Job
+	506  -  Run Bytes Received By Job
+	98  -  Total Bytes Sent By Job
+	506  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :                 1         1 
+	   Disk (KB)            :        9    10240     28772 
+	   Memory (MB)          :        1      128       128 
+	   TimeExecute (s)      :        0                    
+	   TimeSlotBusy (s)     :        3                    
+
+	Job terminated of its own accord at 2026-12-31T01:59:53Z with exit-code 0.
+...
+040 (001.006.000) 2026-12-31 01:59:54 Finished transferring input files
+...
+040 (001.007.000) 2026-12-31 01:59:54 Started transferring input files
+	Transferring to host: <192.168.56.12:9618?addrs=192.168.56.12-9618&alias=node2-abouyahia&noUDP&sock=slot1_1_2163_c771_5>
+...
+040 (001.007.000) 2026-12-31 01:59:54 Finished transferring input files
+...
+040 (001.005.000) 2026-12-31 01:59:54 Started transferring output files
+...
+040 (001.005.000) 2026-12-31 01:59:54 Finished transferring output files
+...
+040 (001.008.000) 2026-12-31 01:59:54 Started transferring input files
+	Transferring to host: <192.168.56.12:9618?addrs=192.168.56.12-9618&alias=node2-abouyahia&noUDP&sock=slot1_2_2163_c771_6>
+...
+040 (001.008.000) 2026-12-31 01:59:54 Finished transferring input files
+...
+005 (001.005.000) 2026-12-31 01:59:54 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	99  -  Run Bytes Sent By Job
+	506  -  Run Bytes Received By Job
+	99  -  Total Bytes Sent By Job
+	506  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :       14    10240     28748 
+	   Memory (MB)          :        1      128       128 
+	   TimeExecute (s)      :        0                    
+	   TimeSlotBusy (s)     :        2                    
+
+	Job terminated of its own accord at 2026-12-31T01:59:53Z with exit-code 0.
+...
+040 (001.009.000) 2026-12-31 01:59:54 Started transferring input files
+	Transferring to host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=slot1_2_2311_0ef7_8>
+...
+040 (001.009.000) 2026-12-31 01:59:54 Finished transferring input files
+...
+001 (001.006.000) 2026-12-31 01:59:55 Job executing on host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=startd_2277_693c>
+	SlotName: slot1_1@node1-abouyahia
+	CondorScratchDir = "/var/lib/condor/execute/dir_2794"
+	Cpus = 1
+	Disk = 28748
+	Memory = 128
+...
+001 (001.008.000) 2026-12-31 01:59:55 Job executing on host: <192.168.56.12:9618?addrs=192.168.56.12-9618&alias=node2-abouyahia&noUDP&sock=startd_2129_e538>
+	SlotName: slot1_2@node2-abouyahia
+	CondorScratchDir = "/var/lib/condor/execute/dir_2328"
+	Cpus = 1
+	Disk = 28772
+	Memory = 128
+...
+001 (001.007.000) 2026-12-31 01:59:55 Job executing on host: <192.168.56.12:9618?addrs=192.168.56.12-9618&alias=node2-abouyahia&noUDP&sock=startd_2129_e538>
+	SlotName: slot1_1@node2-abouyahia
+	CondorScratchDir = "/var/lib/condor/execute/dir_2326"
+	Cpus = 1
+	Disk = 28772
+	Memory = 128
+...
+006 (001.006.000) 2026-12-31 01:59:55 Image size of job updated: 10000
+	1  -  MemoryUsage of job (MB)
+	84  -  ResidentSetSize of job (KB)
+...
+001 (001.009.000) 2026-12-31 01:59:55 Job executing on host: <192.168.56.11:9618?addrs=192.168.56.11-9618&alias=node1-abouyahia&noUDP&sock=startd_2277_693c>
+	SlotName: slot1_2@node1-abouyahia
+	CondorScratchDir = "/var/lib/condor/execute/dir_2797"
+	Cpus = 1
+	Disk = 28748
+	Memory = 128
+...
+040 (001.006.000) 2026-12-31 01:59:55 Started transferring output files
+...
+040 (001.006.000) 2026-12-31 01:59:55 Finished transferring output files
+...
+006 (001.008.000) 2026-12-31 01:59:55 Image size of job updated: 10000
+	1  -  MemoryUsage of job (MB)
+	8  -  ResidentSetSize of job (KB)
+...
+006 (001.007.000) 2026-12-31 01:59:55 Image size of job updated: 10000
+	1  -  MemoryUsage of job (MB)
+	8  -  ResidentSetSize of job (KB)
+...
+005 (001.006.000) 2026-12-31 01:59:55 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	99  -  Run Bytes Sent By Job
+	506  -  Run Bytes Received By Job
+	99  -  Total Bytes Sent By Job
+	506  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :       15    10240     28748 
+	   Memory (MB)          :        1      128       128 
+	   TimeExecute (s)      :        0                    
+	   TimeSlotBusy (s)     :        2                    
+
+	Job terminated of its own accord at 2026-12-31T01:59:55Z with exit-code 0.
+...
+040 (001.008.000) 2026-12-31 01:59:55 Started transferring output files
+...
+040 (001.007.000) 2026-12-31 01:59:56 Started transferring output files
+...
+040 (001.008.000) 2026-12-31 01:59:56 Finished transferring output files
+...
+040 (001.007.000) 2026-12-31 01:59:56 Finished transferring output files
+...
+005 (001.008.000) 2026-12-31 01:59:56 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	99  -  Run Bytes Sent By Job
+	506  -  Run Bytes Received By Job
+	99  -  Total Bytes Sent By Job
+	506  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :       14    10240     28772 
+	   Memory (MB)          :        1      128       128 
+	   TimeExecute (s)      :        0                    
+	   TimeSlotBusy (s)     :        2                    
+
+	Job terminated of its own accord at 2026-12-31T01:59:55Z with exit-code 0.
+...
+005 (001.007.000) 2026-12-31 01:59:56 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	99  -  Run Bytes Sent By Job
+	506  -  Run Bytes Received By Job
+	99  -  Total Bytes Sent By Job
+	506  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :                 1         1 
+	   Disk (KB)            :       10    10240     28772 
+	   Memory (MB)          :        1      128       128 
+	   TimeExecute (s)      :        0                    
+	   TimeSlotBusy (s)     :        3                    
+
+	Job terminated of its own accord at 2026-12-31T01:59:55Z with exit-code 0.
+...
+006 (001.009.000) 2026-12-31 01:59:56 Image size of job updated: 10000
+	1  -  MemoryUsage of job (MB)
+	8  -  ResidentSetSize of job (KB)
+...
+040 (001.009.000) 2026-12-31 01:59:56 Started transferring output files
+...
+040 (001.009.000) 2026-12-31 01:59:56 Finished transferring output files
+...
+005 (001.009.000) 2026-12-31 01:59:56 Job terminated.
+	(1) Normal termination (return value 0)
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Run Local Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Remote Usage
+		Usr 0 00:00:00, Sys 0 00:00:00  -  Total Local Usage
+	100  -  Run Bytes Sent By Job
+	506  -  Run Bytes Received By Job
+	100  -  Total Bytes Sent By Job
+	506  -  Total Bytes Received By Job
+	Partitionable Resources :    Usage  Request Allocated 
+	   Cpus                 :        0        1         1 
+	   Disk (KB)            :       14    10240     28748 
+	   Memory (MB)          :        1      128       128 
+	   TimeExecute (s)      :        1                    
+	   TimeSlotBusy (s)     :        2                    
+
+	Job terminated of its own accord at 2026-12-31T01:59:56Z with exit-code 0.
+...
