@@ -1,0 +1,51 @@
+JOB A01 analyse.sub
+VARS A01 serveur="srv-01"
+
+JOB A02 analyse.sub
+VARS A02 serveur="srv-02"
+
+JOB A03 analyse.sub
+VARS A03 serveur="srv-03"
+
+JOB A04 analyse.sub
+VARS A04 serveur="srv-04"
+
+JOB A05 analyse.sub
+VARS A05 serveur="srv-05"
+
+JOB A06 analyse.sub
+VARS A06 serveur="srv-06"
+
+JOB A07 analyse.sub
+VARS A07 serveur="srv-07"
+
+JOB A08 analyse.sub
+VARS A08 serveur="srv-08"
+
+JOB A09 analyse.sub
+VARS A09 serveur="srv-09"
+
+JOB A10 analyse.sub
+VARS A10 serveur="srv-10"
+
+JOB A11 analyse.sub
+VARS A11 serveur="srv-11"
+
+JOB A12 analyse.sub
+VARS A12 serveur="srv-12"
+
+JOB A13 analyse.sub
+VARS A13 serveur="srv-13"
+
+JOB A14 analyse.sub
+VARS A14 serveur="srv-14"
+
+JOB A15 analyse.sub
+VARS A15 serveur="srv-15"
+
+JOB A16 analyse.sub
+VARS A16 serveur="srv-16"
+
+JOB MERGE merge.sub
+
+PARENT A01 A02 A03 A04 A05 A06 A07 A08 A09 A10 A11 A12 A13 A14 A15 A16 CHILD MERGE

@@ -1,0 +1,2 @@
+022f9c1c976aa07165c11091e2ddc36e86f6a9626ac76e4b5413c3faffcbf80a  ../benchmarks/full/results.txt
+022f9c1c976aa07165c11091e2ddc36e86f6a9626ac76e4b5413c3faffcbf80a  distributed/outputs/results.txt

@@ -1,0 +1,21 @@
+universe                = vanilla
+
+executable              = /usr/bin/python3
+transfer_executable     = False
+
+arguments               = analyse.py $(serveur).log --seuil 20 --fenetre 60
+
+request_cpus            = 1
+request_memory          = 256MB
+request_disk            = 100MB
+
+should_transfer_files   = YES
+when_to_transfer_output = ON_EXIT
+
+transfer_input_files    = analyse.py, ../../data_test/$(serveur).log
+
+output                  = distributed/partials/partial_$(serveur).json
+error                   = distributed/errors/analyse_$(serveur).err
+log                     = distributed/logs/analyse_$(serveur).log
+
+queue 1
